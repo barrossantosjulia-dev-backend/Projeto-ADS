@@ -1,0 +1,17 @@
+C:\Users\Lab\source\repos\Cadastro\Cadastro\bin\Debug\net9.0-windows\Cadastro.exe
+C:\Users\Lab\source\repos\Cadastro\Cadastro\bin\Debug\net9.0-windows\Cadastro.deps.json
+C:\Users\Lab\source\repos\Cadastro\Cadastro\bin\Debug\net9.0-windows\Cadastro.runtimeconfig.json
+C:\Users\Lab\source\repos\Cadastro\Cadastro\bin\Debug\net9.0-windows\Cadastro.dll
+C:\Users\Lab\source\repos\Cadastro\Cadastro\bin\Debug\net9.0-windows\Cadastro.pdb
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.Form1.resources
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.FrmSistema.resources
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.csproj.GenerateResource.cache
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.AssemblyInfoInputs.cache
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.AssemblyInfo.cs
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.csproj.CoreCompileInputs.cache
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.dll
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\refint\Cadastro.dll
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.pdb
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\Cadastro.genruntimeconfig.cache
+C:\Users\Lab\source\repos\Cadastro\Cadastro\obj\Debug\net9.0-windows\ref\Cadastro.dll
